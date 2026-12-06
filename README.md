@@ -92,7 +92,7 @@ Use read-only access for investigation. Do not put an MCP token or Observe secre
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<YOUR-GITHUB-USERNAME>/nestjs-observability-playground.git
+git clone git@github.com:SRayen/nestjs-observe-fullstack-playground.git
 
 # 2. Enter the project directory
 cd nestjs-observability-playground
@@ -107,8 +107,6 @@ cp apps/frontend/.env.example apps/frontend/.env.local
 # 5. Start frontend and backend
 npm run dev
 ```
-
-Replace `<YOUR-GITHUB-USERNAME>` with the GitHub account that publishes the repository. Until it is published, clone the local repository directly or substitute the eventual account name.
 
 Open the frontend at <http://localhost:5173>, the backend at <http://localhost:3000>, and its health check at <http://localhost:3000/api/health>. The Vite development server proxies `/api` to the NestJS API. No Observe credentials, Docker, database, or local collector are needed for the basic app; internet access to DummyJSON is needed for API-backed pages and scenarios.
 
