@@ -112,7 +112,7 @@ Open the frontend at <http://localhost:5173>, the backend at <http://localhost:3
 
 ## Configure NestJS Observe
 
-The playground works without an Observe account, but telemetry appears in the dashboard only after the backend and browser applications are configured.
+The playground works without an Observe account, but telemetry appears in the dashboard only after the backend and browser applications are configured. Create an account or project at [NestJS Observe](https://www.observe.nestjs.com/), then consult the official [Frontend Monitoring](https://www.observe.nestjs.com/documentation/frontend) and [NestJS SDK](https://www.observe.nestjs.com/documentation/sdk) guides as needed.
 
 1. In NestJS Observe, create or select a project and create a **NestJS Server** application for this API.
 2. Put its key pair in the repository-root `.env`:
