@@ -1,5 +1,6 @@
-# nestjs-observability-playground
+# nestjs-observe-fullstack-playground
 
+[![CI](https://github.com/SRayen/nestjs-observe-fullstack-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/SRayen/nestjs-observe-fullstack-playground/actions/workflows/ci.yml)
 [![Node.js 22.16](https://img.shields.io/badge/Node.js-22.16%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![NestJS 11](https://img.shields.io/badge/NestJS-11-ea2845?logo=nestjs&logoColor=white)](https://nestjs.com/)
 [![React 19](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](https://react.dev/)
@@ -53,7 +54,7 @@ Use the sidebar to open **Products explorer**, **Demo scenarios**, and **Archite
 
 | Scenario | What happens | What to inspect |
 |---|---|---|
-| Products Explorer | Load products and search through the NestJS API; the API fetches real product data from DummyJSON. | Browser Page View, API wait, fetch span, and correlated NestJS / outbound HTTP trace. |
+| Products Explorer | Load products and search through the NestJS API; the API fetches real product data from DummyJSON. | Browser Page View, API wait, and fetch span. If both telemetry sides are accepted, confirm the matching NestJS and outbound HTTP spans in the same trace. |
 | Slow API | Run **Simulated slow API**. NestJS waits locally for 3.5 seconds, then returns a fixed response. | The browser wait and `demo.slow-api.simulated-latency` Observe span. This is simulated latency, not a real upstream, database, or network delay. |
 | Parallel API Calls | Run **Parallel API calls**. One request fetches products, users, and posts concurrently. | The aggregate operation and its three outbound HTTP calls. |
 | NestJS Observe Custom Spans | Run **NestJS Observe spans**. `TracerService.createSpan()` wraps product loading and summary calculation. | Nested Observe spans within the request trace. Backend Observe credentials are needed to see them in the cloud dashboard. |
@@ -92,10 +93,10 @@ Use read-only access for investigation. Do not put an MCP token or Observe secre
 
 ```bash
 # 1. Clone the repository
-git clone git@github.com:SRayen/nestjs-observe-fullstack-playground.git
+git clone https://github.com/SRayen/nestjs-observe-fullstack-playground.git
 
 # 2. Enter the project directory
-cd nestjs-observability-playground
+cd nestjs-observe-fullstack-playground
 
 # 3. Install dependencies
 npm install

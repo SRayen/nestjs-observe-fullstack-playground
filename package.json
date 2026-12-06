@@ -1,5 +1,5 @@
 {
-  "name": "nestjs-observability-playground",
+  "name": "nestjs-observe-fullstack-playground",
   "version": "1.0.0",
   "private": true,
   "description": "A full-stack playground for NestJS Observe, browser monitoring, distributed tracing, and OpenTelemetry.",
