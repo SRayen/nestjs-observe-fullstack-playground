@@ -14,6 +14,10 @@ This is a learning project, not a production application. It needs Node.js, npm,
 
 This is an independent community-built educational project. It is not an official NestJS project and is not affiliated with or endorsed by the NestJS team.
 
+![NestJS Observe Fullstack Playground Demo](docs/assets/demo.gif)
+
+*A real walkthrough of Products Explorer, simulated API latency, parallel requests, and custom spans in the running app.*
+
 ## What You Will Learn
 
 - **Observability:** Logs describe events, metrics summarize behavior over time, and traces show the path and timing of one operation.
